@@ -1,0 +1,16 @@
+data:
+  fer_csv_path: "data/raw/fer2013_new.csv"
+  img_size: 48
+  num_classes: 7
+
+train:
+  batch_size: 64
+  epochs: 30
+  learning_rate: 0.001
+  val_size: 0.1
+  test_size: 0.1
+  random_state: 42
+
+model:
+  best_model_path: "models/best_model_good.h5"
+

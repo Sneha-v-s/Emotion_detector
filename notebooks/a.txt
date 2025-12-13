@@ -1,0 +1,7 @@
+cd "C:\Users\SNEHA\OneDrive\Desktop\mini_prj\emotion_detection_project"
+.\.venv\Scripts\activate
+
+python -m src.models.train
+python -m src.app.realtime_emotion
+
+python -m src.models.evaluate
